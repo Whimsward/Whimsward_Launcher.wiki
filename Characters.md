@@ -7,7 +7,7 @@ Digger to Sixwell.
 * Bears the Sigil of the Questant Arrow.
 * Primary protagonist of 
 Path of the Digger
-### Will
+### [Will]
 *  One of two brothers conducting the Rite of the Path alone.
 * Bears the Sigil of Fellowship
 * Secondary protagonist of Path of the Digger and primary protagonist of
