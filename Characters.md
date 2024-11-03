@@ -1,5 +1,5 @@
 ## Playable Characters
-### Fenn
+### [Fenn](Fenn)
 *  One of two brothers tasked with performing an unguided 
 Rite of the Path 
 to ensure the return of the 
