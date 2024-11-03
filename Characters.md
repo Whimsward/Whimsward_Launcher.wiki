@@ -1,12 +1,12 @@
 ## Playable Characters
 ### [Fenn](Fenn)
 *  One of two brothers tasked with performing an unguided 
-[Rite of the Path](Rite of the Path)
+[Rite of the Path](Rite_of_the_Path)
 to ensure the return of the 
-[Digger](Digger of Sixwell) to [Sixwell](Sixwell). 
+[Digger](Digger_of_Sixwell) to [Sixwell](Sixwell). 
 * Bears the [Sigil](Sigil) of the Questant Arrow.
 * Primary protagonist of 
-[Path of the Digger](Path of the Digger)
+[Path of the Digger](Path_of_the_Digger)
 ### [Will](Will)
 *  One of two brothers conducting the Rite of the Path alone.
 * Bears the Sigil of Fellowship
