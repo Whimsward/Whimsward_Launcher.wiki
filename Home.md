@@ -7,3 +7,8 @@ See:
 * [Characters](Characters) 
 * [Environs](Environs)
 * [Magic](Practicing_Magic)
+
+I may also use this to outline the game systems associated with my ideas.
+
+See:
+* [Systems](Systems)
