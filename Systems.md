@@ -1,11 +1,17 @@
 * [Diegetic Magic](Practicing_Magic)
 
-* Character Traits
+* Character [Traits](Trait) and [Progression](Progression)
 
 * Combat
-** Beats
-** Actions
-** Attack Types
+
+  *  [Beats](Beat)
+
+  * [Actions](Action)
+
+  * Attack Types
 
 * Exploration
-** Movement 
+  * Movement
+
+* Presentation
+  * Sidelong
